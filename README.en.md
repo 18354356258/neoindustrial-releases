@@ -17,7 +17,15 @@
 | Windows x64 | `NeoIndustrial_Windows_v3.30.08_20261225_win-x64.zip` | 335 MB | `46f0c48a274b4bfca8778d31531cf0a25bb4df128050ae966757db3050e64e02` |
 | Linux x64 (Xinchuang) | `NeoIndustrial_Linux_Xinchuang_v3.30.08_20261225.tar.gz` (local package name `NeoIndustrial_信创自测包_v3.30.08_20261225.tar.gz`) | 349 MB | `3f2480885d65aee60227cfb56ed1a1445bff9905f7b379fde163faef0ed9269d` |
 
-**Download**: [→ Releases (all versions)](https://github.com/18354356258/neoindustrial-releases/releases)
+**Download**:
+
+- GitHub Releases (complete single files): [→ Releases](https://github.com/18354356258/neoindustrial-releases/releases)
+- Gitee Releases (mirror): [→ v3.30.08](https://gitee.com/JEDI_MASTER/neoindustrial-releases/releases/tag/v3.30.08)
+
+> **Gitee split volumes**: Gitee caps each release asset at **100 MB**, so the two large packages are published as 90 MB volumes (`…zip.001`–`…004`, `…tar.gz.001`–`…004`). Download **all volumes** of a package and merge them — the merged SHA256 is in the table above:
+>
+> - Windows: `copy /b NeoIndustrial_Windows_v3.30.08_20261225_win-x64.zip.001 + ….002 + ….003 + ….004 NeoIndustrial_Windows_v3.30.08_20261225_win-x64.zip` (or open `.001` with 7-Zip / WinRAR to extract)
+> - Linux: `cat NeoIndustrial_Linux_Xinchuang_v3.30.08_20261225.tar.gz.00[1-4] > NeoIndustrial_Linux_Xinchuang_v3.30.08_20261225.tar.gz`
 
 ---
 
