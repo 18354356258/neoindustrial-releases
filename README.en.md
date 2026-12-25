@@ -15,7 +15,7 @@
 | Platform | Package | Size | SHA256 |
 |---|---|---|---|
 | Windows x64 | `NeoIndustrial_Windows_v3.30.08_20261225_win-x64.zip` | 335 MB | `46f0c48a274b4bfca8778d31531cf0a25bb4df128050ae966757db3050e64e02` |
-| Linux x64 (Xinchuang) | `NeoIndustrial_信创自测包_v3.30.08_20261225.tar.gz` | 349 MB | `3f2480885d65aee60227cfb56ed1a1445bff9905f7b379fde163faef0ed9269d` |
+| Linux x64 (Xinchuang) | `NeoIndustrial_Linux_Xinchuang_v3.30.08_20261225.tar.gz` (local package name `NeoIndustrial_信创自测包_v3.30.08_20261225.tar.gz`) | 349 MB | `3f2480885d65aee60227cfb56ed1a1445bff9905f7b379fde163faef0ed9269d` |
 
 **Download**: [→ Releases (all versions)](https://github.com/18354356258/neoindustrial-releases/releases)
 
@@ -39,6 +39,25 @@
 - the Enterprise Edition is **not open source**; it is commercially licensed software (see [EULA](EULA.en.md)).
 
 > A note on numbers: the figures above are the snapshot from the paper submission (Dec 2026). The current build is larger — 267 built-in MCP tools, 24 collectable drivers (21 built-in + 3 bundled plugins), 9 semantic entity types / 17 variable relation types / 12 event handling modes. The paper cites 253 tools because that is the number at the time it was written.
+
+---
+
+## ⚖️ Usage restrictions & legal notice (important)
+
+> **By downloading, installing, copying, or running the Software you confirm that you have read, understood and agree to be bound by the [End User License Agreement (EULA)](EULA.en.md) and all terms below. If you do not agree, do not download, install or use the Software.**
+
+Without the Licensor's prior written consent, the following are **prohibited**:
+
+- **Reverse engineering** — decompiling, disassembling or reverse engineering the Software, or attempting to derive its source code;
+- **Modification** — modifying, translating, adapting the Software, or creating derivative works based on it;
+- **Circumventing protection** — cracking, bypassing, removing or otherwise defeating license verification, machine binding, trial-period limits or other technical protection measures;
+- **Rental / distribution** — renting, lending, selling, assigning or distributing the Software or license codes, or providing the Software as a service to third parties;
+- **Removing notices** — removing or altering copyright, trademark or other proprietary notices in the Software;
+- **Unlawful use** — any use that violates the laws and regulations of the People's Republic of China.
+
+**Legal liability** — If you breach any of the above, the Licensor may immediately terminate your license and reserves the right to pursue legal liability under the *Copyright Law of the People's Republic of China*, the *Regulations on the Protection of Computer Software*, the *Anti-Unfair Competition Law of the People's Republic of China* and other applicable laws — including demands to stop the infringement, eliminate the effects, compensate losses and cover reasonable enforcement costs. Suspected criminal offences will be referred to the judicial authorities.
+
+**Trial** — The 30-day unactivated trial (2 devices, 2 users) is for evaluation only; you may not extend or evade the trial limits by modifying or circumventing them.
 
 ---
 
