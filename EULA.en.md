@@ -67,19 +67,24 @@ The Licensee shall not (and shall not permit others to):
 
 10.1 If the Licensee breaches any term of this Agreement, the license granted terminates automatically and the Licensee shall immediately stop using the Software and delete it.
 10.2 A Commercial License expires at the end of its term if not renewed (the trial and license validity end on their expiry dates).
-10.3 Sections 4, 6, 9, 11 and 12 survive termination.
+10.3 Sections 4, 6, 9, 11, 12 and 13 survive termination.
 
-## 11. Governing Law and Dispute Resolution
+## 11. Breach of Agreement
 
-11.1 This Agreement is governed by the laws of the **People's Republic of China**.
-11.2 Disputes shall first be addressed through friendly negotiation; failing that, they shall be submitted to the competent people's court at the Licensor's domicile.
+11.1 If the Licensee breaches this Agreement (in particular the restrictions in Section 4), the Licensor may immediately terminate the license and require the Licensee to stop the infringement, delete the Software and compensate for the losses suffered (including reasonable costs of enforcement such as attorney fees, notarisation and investigation costs).
+11.2 The Licensor may pursue legal liability under the *Copyright Law of the People's Republic of China*, the *Regulations on the Protection of Computer Software*, the *Anti-Unfair Competition Law of the People's Republic of China* and other applicable laws; suspected criminal offences will be referred to the judicial authorities.
 
-## 12. Miscellaneous
+## 12. Governing Law and Dispute Resolution
 
-12.1 This Agreement is the entire agreement between the parties regarding the Software; where a separate written agreement exists on the same matter, that agreement prevails.
-12.2 If any provision is held invalid, the remaining provisions remain in effect.
-12.3 Use of the Software constitutes acceptance of this Agreement; updates to this Agreement will be notified in a reasonable manner before further use.
+12.1 This Agreement is governed by the laws of the **People's Republic of China**.
+12.2 Disputes shall first be addressed through friendly negotiation; failing that, they shall be submitted to the competent people's court at the Licensor's domicile.
 
-## 13. Contact
+## 13. Miscellaneous
+
+13.1 This Agreement is the entire agreement between the parties regarding the Software; where a separate written agreement exists on the same matter, that agreement prevails.
+13.2 If any provision is held invalid, the remaining provisions remain in effect.
+13.3 Downloading, installing, copying or using the Software constitutes acceptance of this Agreement; updates to this Agreement will be notified in a reasonable manner before further use.
+
+## 14. Contact
 
 📮 `751326339@qq.com`　📞 `+86 18354356258` / `+86 18854344113`
