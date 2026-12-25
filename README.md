@@ -17,7 +17,15 @@
 | Windows x64 | `NeoIndustrial_Windows_v3.30.08_20261225_win-x64.zip` | 335 MB | `46f0c48a274b4bfca8778d31531cf0a25bb4df128050ae966757db3050e64e02` |
 | 信创 Linux x64 | `NeoIndustrial_Linux_Xinchuang_v3.30.08_20261225.tar.gz`（本地包名 `NeoIndustrial_信创自测包_v3.30.08_20261225.tar.gz`） | 349 MB | `3f2480885d65aee60227cfb56ed1a1445bff9905f7b379fde163faef0ed9269d` |
 
-**下载**：[→ Releases 页面（全部版本）](https://github.com/18354356258/neoindustrial-releases/releases)
+**下载**：
+
+- GitHub Releases（完整单文件）：[→ Releases 页面](https://github.com/18354356258/neoindustrial-releases/releases)
+- Gitee Releases（镜像）：[→ v3.30.08](https://gitee.com/JEDI_MASTER/neoindustrial-releases/releases/tag/v3.30.08)
+
+> **Gitee 分卷说明**：Gitee 的 Release 附件单文件限 **100 MB**，所以两个大包在 Gitee 上以 90 MB 分卷发布（`…zip.001`~`…004`、`…tar.gz.001`~`…004`）。请下载同一包的**全部分卷**后合并，合并后的 SHA256 见上表：
+>
+> - Windows：`copy /b NeoIndustrial_Windows_v3.30.08_20261225_win-x64.zip.001 + ….002 + ….003 + ….004 NeoIndustrial_Windows_v3.30.08_20261225_win-x64.zip`（或用 7-Zip / WinRAR 打开 `.001` 直接解压）
+> - Linux：`cat NeoIndustrial_Linux_Xinchuang_v3.30.08_20261225.tar.gz.00[1-4] > NeoIndustrial_Linux_Xinchuang_v3.30.08_20261225.tar.gz`
 
 ---
 
