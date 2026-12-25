@@ -1,144 +1,144 @@
-# NeoIndustrial 企业版 · 下载 / 试用 / 授权
+# NeoIndustrial Enterprise Edition · Download / Trial / Licensing
 
-**中文** | [English](README.en.md)
+[中文](README.zh-CN.md) | **English**
 
-> **NeoIndustrial** 是一套跑在工厂现场的工业数据采集与智能分析平台（Web 企业版，闭源商业软件）。
-> 本仓库只做一件事：发布**企业版安装包**和**试用 / 授权说明**。
+> **NeoIndustrial** is an industrial data-acquisition and intelligent-analysis platform that runs on the factory floor (Web Enterprise Edition, proprietary commercial software).
+> This repository does exactly one thing: publish the **Enterprise Edition installers** and the **trial / licensing notes**.
 >
-> 开源社区版（Windows 桌面采集器，AGPL-3.0）在另一仓库：
+> The open-source Community Edition (Windows desktop collector, AGPL-3.0) lives in a separate repository:
 > [github.com/18354356258/NeoIndustrial](https://github.com/18354356258/NeoIndustrial) ｜ [gitee.com/JEDI_MASTER/neoIndustrial](https://gitee.com/JEDI_MASTER/neoIndustrial)
 
 ---
 
-## 🔖 当前版本：v3.30.08（2026-12-25）
+## 🔖 Current version: v3.30.08 (2026-12-25)
 
-| 平台 | 安装包 | 大小 | SHA256 |
+| Platform | Package | Size | SHA256 |
 |---|---|---|---|
 | Windows x64 | `NeoIndustrial_Windows_v3.30.08_20261225_win-x64.zip` | 335 MB | `46f0c48a274b4bfca8778d31531cf0a25bb4df128050ae966757db3050e64e02` |
-| 信创 Linux x64 | `NeoIndustrial_Linux_Xinchuang_v3.30.08_20261225.tar.gz`（本地包名 `NeoIndustrial_信创自测包_v3.30.08_20261225.tar.gz`） | 349 MB | `3f2480885d65aee60227cfb56ed1a1445bff9905f7b379fde163faef0ed9269d` |
+| Linux x64 (Xinchuang) | `NeoIndustrial_Linux_Xinchuang_v3.30.08_20261225.tar.gz` (local package name `NeoIndustrial_信创自测包_v3.30.08_20261225.tar.gz`) | 349 MB | `3f2480885d65aee60227cfb56ed1a1445bff9905f7b379fde163faef0ed9269d` |
 
-**下载**：
+**Download**:
 
-- GitHub Releases（完整单文件）：[→ Releases 页面](https://github.com/18354356258/neoindustrial-releases/releases)
-- Gitee Releases（镜像）：[→ v3.30.08](https://gitee.com/JEDI_MASTER/neoindustrial-releases/releases/tag/v3.30.08)
+- GitHub Releases (complete single files): [→ Releases](https://github.com/18354356258/neoindustrial-releases/releases)
+- Gitee Releases (mirror): [→ v3.30.08](https://gitee.com/JEDI_MASTER/neoindustrial-releases/releases/tag/v3.30.08)
 
-> **Gitee 分卷说明**：Gitee 的 Release 附件单文件限 **100 MB**，所以两个大包在 Gitee 上以 90 MB 分卷发布（`…zip.001`~`…004`、`…tar.gz.001`~`…004`）。请下载同一包的**全部分卷**后合并，合并后的 SHA256 见上表：
+> **Gitee split volumes**: Gitee caps each release asset at **100 MB**, so the two large packages are published as 90 MB volumes (`…zip.001`–`…004`, `…tar.gz.001`–`…004`). Download **all volumes** of a package and merge them — the merged SHA256 is in the table above:
 >
-> - Windows：`copy /b NeoIndustrial_Windows_v3.30.08_20261225_win-x64.zip.001 + ….002 + ….003 + ….004 NeoIndustrial_Windows_v3.30.08_20261225_win-x64.zip`（或用 7-Zip / WinRAR 打开 `.001` 直接解压）
-> - Linux：`cat NeoIndustrial_Linux_Xinchuang_v3.30.08_20261225.tar.gz.00[1-4] > NeoIndustrial_Linux_Xinchuang_v3.30.08_20261225.tar.gz`
+> - Windows: `copy /b NeoIndustrial_Windows_v3.30.08_20261225_win-x64.zip.001 + ….002 + ….003 + ….004 NeoIndustrial_Windows_v3.30.08_20261225_win-x64.zip` (or open `.001` with 7-Zip / WinRAR to extract)
+> - Linux: `cat NeoIndustrial_Linux_Xinchuang_v3.30.08_20261225.tar.gz.00[1-4] > NeoIndustrial_Linux_Xinchuang_v3.30.08_20261225.tar.gz`
 
 ---
 
-## 先说清楚：这是什么、不是什么
+## What this is — and what it is not
 
-**是**——一套已经在工厂里跑着的平台：数据采集 → 语义建模 → 数据源与分析 → AI 助手（取数、分析、出看板/报告）→ 成果交付，一个进程、浏览器访问。
+**It is** a platform already running on a factory floor: data acquisition → semantic modelling → datasources & analytics → an AI assistant (queries, analysis, dashboards/reports) → deliverables — all in one process, accessed from a browser.
 
-**真实部署现场**（论文口径，2026-12）：
+**The real deployment** (as reported in the paper, Dec 2026):
 
-- 山东一家铝挤压工厂，**一条**铝挤压线：6 台设备、262 个点位、30 个生产级协议驱动、253 个 MCP 工具；
-- 平台经历 419 次版本迭代、463 条自动化回归断言；
-- 读路径（查数、看板、报告）每天在生产里用；
-- **写路径（改参数、下发程序、启停）完整实现并在测试通道里验证过，但从未在生产机床上执行过任何一个动作**——一帧发出去的报文收不回来，程序装进机床就开始削了，所以没有做「自动执行」。
+- one aluminium-extrusion line at a factory in Shandong: 6 machines, 262 tags, 30 production-grade protocol drivers, 253 MCP tools;
+- 419 version iterations, 463 automated regression assertions;
+- the **read path** (queries, dashboards, reports) is in daily production use;
+- the **write path** (changing parameters, downloading programs, start/stop) is fully implemented and has been exercised in a test channel — **but it has never executed a single action on a production machine tool**: a frame already on the wire cannot be recalled, and a program starts cutting the moment it lands on the machine.
 
-**不是**——不是「AI 全自动工厂」，也不是「通过认证 / 官方测评」：
+**It is not** an "AI-automatic factory", and it is not "certified" by anyone:
 
-- 写操作必须过命令单：试运行、指定人审批、有效期（TTL）、联锁与熔断、回读对账五判定；
-- 论文是 AAAI-27 Bridge 的 non-archival 论文（见下），不是 AAAI 主会；
-- 企业版**不开源**，是商业授权软件（见 [EULA](EULA.md)）。
+- write actions must travel as a ticket — dry run, named approval, TTL, interlocks and breakers, five-verdict reconciliation;
+- the paper is a non-archival paper at the AAAI-27 Bridge Programme (see below), not the AAAI main conference;
+- the Enterprise Edition is **not open source**; it is commercially licensed software (see [EULA](EULA.en.md)).
 
-> 数字口径提示：上面是**论文投稿时（2026-12）的快照**。当前版本更大——267 个内置 MCP 工具、24 个可采集驱动（内置 21 + 随包插件 3）、9 类语义实体 / 17 种变量关系 / 12 种事件处理方式。论文里写 253 个工具，是因为论文只认当时那个版本的数字。
-
----
-
-## ⚖️ 使用限制与法律声明（重要）
-
-> **下载、安装、复制或运行本软件，即视为您已阅读、理解并同意受 [《最终用户许可协议（EULA）》](EULA.md) 及以下全部条款约束。如不同意，请勿下载、安装或使用本软件。**
-
-未经许可方书面同意，**禁止**下列任何行为：
-
-- **逆向工程**：反编译、反汇编、反向工程本软件，或试图获取其源代码；
-- **修改**：修改、翻译、改编本软件，或基于本软件制作衍生作品；
-- **规避技术保护**：破解、绕过、删除或以任何方式规避授权校验、机器码绑定、试用期限制等技术保护措施；
-- **出租 / 分发**：出租、出借、出售、转让、分发本软件或授权码，或将本软件作为服务提供给第三方；
-- **抹除标识**：移除或修改本软件中的版权、商标及其他权利标识；
-- **违法用途**：将本软件用于任何违反中华人民共和国法律法规的用途。
-
-**法律责任**：违反上述任一条款的，许可方有权立即终止您的使用许可，并保留依据《中华人民共和国著作权法》《计算机软件保护条例》《中华人民共和国反不正当竞争法》等法律法规追究法律责任的权利，包括要求停止侵权、消除影响、赔偿损失及合理的维权费用；涉嫌犯罪的，依法移送司法机关处理。
-
-**关于试用**：未激活时的 30 天试用（设备 2 台、用户 2 人）仅供评估；不得通过修改、绕过试用限制等方式延长试用或规避限制。
+> A note on numbers: the figures above are the snapshot from the paper submission (Dec 2026). The current build is larger — 267 built-in MCP tools, 24 collectable drivers (21 built-in + 3 bundled plugins), 9 semantic entity types / 17 variable relation types / 12 event handling modes. The paper cites 253 tools because that is the number at the time it was written.
 
 ---
 
-## 📦 下载与安装
+## ⚖️ Usage restrictions & legal notice (important)
+
+> **By downloading, installing, copying, or running the Software you confirm that you have read, understood and agree to be bound by the [End User License Agreement (EULA)](EULA.en.md) and all terms below. If you do not agree, do not download, install or use the Software.**
+
+Without the Licensor's prior written consent, the following are **prohibited**:
+
+- **Reverse engineering** — decompiling, disassembling or reverse engineering the Software, or attempting to derive its source code;
+- **Modification** — modifying, translating, adapting the Software, or creating derivative works based on it;
+- **Circumventing protection** — cracking, bypassing, removing or otherwise defeating license verification, machine binding, trial-period limits or other technical protection measures;
+- **Rental / distribution** — renting, lending, selling, assigning or distributing the Software or license codes, or providing the Software as a service to third parties;
+- **Removing notices** — removing or altering copyright, trademark or other proprietary notices in the Software;
+- **Unlawful use** — any use that violates the laws and regulations of the People's Republic of China.
+
+**Legal liability** — If you breach any of the above, the Licensor may immediately terminate your license and reserves the right to pursue legal liability under the *Copyright Law of the People's Republic of China*, the *Regulations on the Protection of Computer Software*, the *Anti-Unfair Competition Law of the People's Republic of China* and other applicable laws — including demands to stop the infringement, eliminate the effects, compensate losses and cover reasonable enforcement costs. Suspected criminal offences will be referred to the judicial authorities.
+
+**Trial** — The 30-day unactivated trial (2 devices, 2 users) is for evaluation only; you may not extend or evade the trial limits by modifying or circumventing them.
+
+---
+
+## 📦 Download & install
 
 ### Windows x64
 
-1. 下载 zip，解压到任意目录（如 `D:\NeoIndustrial`）
-2. 双击 `start.bat`
-3. 浏览器打开 <http://localhost:5160>
-4. 初始账号 `admin` / `admin@123`（**首次登录后请立即修改密码**）
+1. Download the zip and extract it anywhere (e.g. `D:\NeoIndustrial`)
+2. Double-click `start.bat`
+3. Open <http://localhost:5160>
+4. Initial account `admin` / `admin@123` (**change the password right after first login**)
 
-> 需要 Windows 10 / 11 或 Server 2016+（x64）；自带 .NET 运行时与 MySQL，无需另外安装。
+> Requires Windows 10 / 11 or Server 2016+ (x64). Ships with the .NET runtime and MySQL — nothing else to install.
 
-### 信创 Linux x64
+### Linux x64 (Xinchuang)
 
 ```bash
 sudo mkdir -p /opt/NeoIndustrial/Data
 sudo tar -xzf NeoIndustrial_信创自测包_v3.30.08_20261225.tar.gz -C /opt/NeoIndustrial
-# 然后按包内《安装部署说明》《部署自检清单》操作（SELinux 处理、systemd 托管、升级回滚）
+# then follow the documents inside the package (SELinux, systemd, upgrade/rollback)
 ```
 
-- 包内文档：《安装部署说明》《部署自检清单》《系统使用手册》《版本切换与升级手册》等。
-- 支持信创环境（麒麟 + 达梦/MySQL 等，按《安装部署说明》为准）。
+- Docs in the package: installation guide, deployment checklist, user manual, upgrade manual (Chinese).
+- Xinchuang environments (Kylin + DM/MySQL, etc.) are supported — see the installation guide.
 
 ---
 
-## 🎫 试用与授权
+## 🎫 Trial & licensing
 
-| 状态 | 限制 |
+| State | Limits |
 |---|---|
-| **未激活（试用）** | 自首次启动起 **30 天**；最多 **2 台设备**、**2 个用户** |
-| **试用到期未激活** | 除激活页（`/activation`）外不可进入系统 |
-| **已激活** | 按授权码的授权范围（设备数 / 有效期）使用 |
+| **Not activated (trial)** | **30 days** from first start; at most **2 devices** and **2 users** |
+| **Trial expired** | only the activation page (`/activation`) is reachable |
+| **Activated** | as per the license code (device count / expiry) |
 
-**怎么激活**（离线 RSA 授权，机器码绑定，不需要联网）：
+**How to activate** (offline RSA license, bound to the machine ID, no internet needed):
 
-1. 登录后打开 `/activation` 页面 → 复制**机器码**；
-2. 把机器码发到下面的联系方式；
-3. 收到**授权码** → 粘贴到激活页 → 激活。
+1. Open `/activation` after login → copy the **machine ID**;
+2. Send it to the contact below;
+3. Paste the **license code** you receive into the activation page.
 
-**试用延期 / 购买授权 / 授权咨询**：📮 `751326339@qq.com`　📞 `18354356258` / `18854344113`（张成龙，微信同号）
+**Trial extension / purchase / licensing questions**: 📮 `751326339@qq.com`　📞 `+86 18354356258` / `+86 18854344113` (Zhang Chenglong, WeChat same number)
 
 ---
 
-## 📄 论文与视频
+## 📄 Paper & videos
 
-**论文**（AAAI-27 Bridge Programme *From Agent Benchmarks to Deployment Evidence*，Bench2Evidence，Montréal，2027-02-16/17，non-archival，**Poster #79 · Accept**）：
+**Paper** (AAAI-27 Bridge Programme *From Agent Benchmarks to Deployment Evidence*, Bench2Evidence, Montréal, 16–17 Feb 2027, non-archival, **Poster #79 · Accept**):
 
 > *Deployment Evidence from a Live Industrial Platform: Tool Gating, Execution Governance, and What We Refused to Automate*
 > Chenglong Zhang, Luchang Cui — Shandong Innovation Precision Technology Co., Ltd.
 
-- 论文 PDF（8 页）/ A0 海报 / 15 分钟宣讲视频：
+- Paper PDF (8 pages) / A0 poster / 15-minute talk:
   [GitHub · `academic/`](https://github.com/18354356258/NeoIndustrial/tree/main/academic) ｜ [Gitee · `学术材料/`](https://gitee.com/JEDI_MASTER/neoIndustrial/tree/master/学术材料)
-- 另有一篇 2 页实践者声明（#13）获 **Accept as Statement of Interest**。
+- A 2-page practitioner statement (#13) was also accepted as a Statement of Interest.
 
-**视频**
+**Videos**
 
-| 视频 | 时长 | 语言 | 链接 |
+| Video | Length | Language | Link |
 |---|---|---|---|
-| AAAI-27 Bridge 宣讲（Bench2Evidence） | 15:01 | 英文讲解 + 中英字幕 | [GitHub](https://github.com/18354356258/NeoIndustrial/blob/main/academic/NeoIndustrial_AAAI27_BridgeB2_talk_15min_EN.mp4) |
-| NeoIndustrial 平台全流程演示 | 9:10 | 中文旁白 + 中英字幕 | [v3.30.08 Release 附件](https://github.com/18354356258/neoindustrial-releases/releases) |
+| AAAI-27 Bridge talk (Bench2Evidence) | 15:01 | English narration, EN+ZH subtitles | [GitHub](https://github.com/18354356258/NeoIndustrial/blob/main/academic/NeoIndustrial_AAAI27_BridgeB2_talk_15min_EN.mp4) |
+| NeoIndustrial platform walkthrough | 9:10 | Chinese narration, ZH+EN subtitles | [v3.30.08 Release asset](https://github.com/18354356258/neoindustrial-releases/releases) |
 
 ---
 
-## ⚖️ 许可
+## ⚖️ License
 
-- **企业版**：闭源商业软件，使用受 [最终用户许可协议（EULA）](EULA.md) 约束；未获授权仅可用于 30 天试用评估。
-- **社区版**（另一仓库）：Windows 桌面采集器，AGPL-3.0 开源。
-- 随包第三方组件许可见包内 `licenses/` 目录。
+- **Enterprise Edition**: proprietary commercial software, governed by the [End User License Agreement (EULA)](EULA.en.md); without a commercial license it may only be used for the 30-day trial evaluation.
+- **Community Edition** (separate repository): Windows desktop collector, AGPL-3.0.
+- Third-party component licenses are listed in `licenses/` inside the package.
 
-## 📬 联系
+## 📬 Contact
 
-📮 `751326339@qq.com`　📞 `18354356258` / `18854344113`（张成龙，微信同号）
+📮 `751326339@qq.com`　📞 `+86 18354356258` / `+86 18854344113` (Zhang Chenglong, WeChat same number)
 
-GitHub：[18354356258/NeoIndustrial](https://github.com/18354356258/NeoIndustrial) ｜ Gitee：[JEDI_MASTER/neoIndustrial](https://gitee.com/JEDI_MASTER/neoIndustrial)
+GitHub: [18354356258/NeoIndustrial](https://github.com/18354356258/NeoIndustrial) ｜ Gitee: [JEDI_MASTER/neoIndustrial](https://gitee.com/JEDI_MASTER/neoIndustrial)
