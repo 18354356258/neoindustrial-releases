@@ -29,6 +29,18 @@
 
 ---
 
+## 🖼 界面
+
+**登录页**（英文界面）
+
+![NeoIndustrial 登录页](screenshots/login.png)
+
+**AI 干活**（Hermes Evolution：一句话 → 拆任务 → 调工具 → 出看板）
+
+![NeoIndustrial AI 页面 · 干活中](screenshots/ai-working.png)
+
+---
+
 ## 先说清楚：这是什么、不是什么
 
 **是**——一套已经在工厂里跑着的平台：数据采集 → 语义建模 → 数据源与分析 → AI 助手（取数、分析、出看板/报告）→ 成果交付，一个进程、浏览器访问。
