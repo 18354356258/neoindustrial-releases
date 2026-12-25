@@ -29,6 +29,18 @@
 
 ---
 
+## 🖼 Screens
+
+**Sign in** (English UI)
+
+![NeoIndustrial sign-in](screenshots/login.png)
+
+**AI at work** (Hermes Evolution: one sentence → plan → tool calls → dashboard)
+
+![NeoIndustrial AI page · working](screenshots/ai-working.png)
+
+---
+
 ## What this is — and what it is not
 
 **It is** a platform already running on a factory floor: data acquisition → semantic modelling → datasources & analytics → an AI assistant (queries, analysis, dashboards/reports) → deliverables — all in one process, accessed from a browser.
